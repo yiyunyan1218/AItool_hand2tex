@@ -1,0 +1,13 @@
+backend/.env
+backend/storage/*
+!backend/storage/.gitkeep
+
+frontend/node_modules/
+frontend/dist/
+
+.pytest_cache/
+pytest-tmp*/
+pytest-cache-files-*/
+
+__pycache__/
+*.pyc
